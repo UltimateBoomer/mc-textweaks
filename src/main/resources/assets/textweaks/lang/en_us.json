@@ -59,7 +59,7 @@
 	
 	"text.autoconfig.textweaks.option.other": "Other",
 	"text.autoconfig.textweaks.option.other.@Tooltip": "Other/Debug options",
-	"text.autoconfig.textweaks.option.disableNotice": "Disable Notice Message",
+	"text.autoconfig.textweaks.option.other.disableNotice": "Disable Notice Message",
 	"text.autoconfig.textweaks.option.other.parallelPreScaling": "Concurrent Pre-scaling",
 	"text.autoconfig.textweaks.option.other.parallelPreScaling.@Tooltip[0]": "Use Minecraft's executor to parallelize processing",
 	"text.autoconfig.textweaks.option.other.parallelPreScaling.@Tooltip[1]": "Can marginally improve scaling performance",
